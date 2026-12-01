@@ -60,7 +60,7 @@ Os projetos abaixo mostram diferentes problemas de negócio que transformei em p
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/efsosud-rgb/MEDBOX_V3_ZERO">
-        <img src="https://efsosud-rgb.github.io/imagens/medbox-painel-de-lances.png" alt="MedBox - painel de compras e cotações" width="100%">
+        <img src="https://raw.githubusercontent.com/efsosud-rgb/efsosud-rgb/main/imagens/medbox-painel-de-lances.png" alt="MedBox - painel de compras e cotações" width="100%">
       </a>
       <h3>MedBox · Inteligência comercial</h3>
       <p>Conjunto de ferramentas para uma distribuidora de produtos hospitalares: comparação de preços, compras, cotações, licitações e acompanhamento de indicadores.</p>
@@ -79,9 +79,7 @@ Os projetos abaixo mostram diferentes problemas de negócio que transformei em p
       <p><a href="https://efsosud-rgb.github.io/controle-despesas/">Abrir aplicativo</a> · <a href="https://github.com/efsosud-rgb/controle-despesas">Código</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/efsosud-rgb/stillfit-cgi-render">
-        <img src="https://efsosud-rgb.github.io/imagens/still-fit-render.jpg" alt="Still Fit - visualização 3D do espaço da academia" width="100%">
-      </a>
+      <p align="center"><strong>STILL FIT · PROJETO 3D</strong></p>
       <h3>Still Fit · Visualização 3D</h3>
       <p>Projeto de modelagem e visualização tridimensional de uma academia, criado para apoiar a apresentação do espaço e o planejamento de franquia.</p>
       <p><strong>Entrega visual:</strong> ambiente, equipamentos, materiais e iluminação construídos para gerar imagens de apresentação.</p>
