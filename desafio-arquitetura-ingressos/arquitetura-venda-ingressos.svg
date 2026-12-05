@@ -1,77 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050">
-<defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071426"/><stop offset="1" stop-color="#142c4b"/></linearGradient>
- <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#d9edff"/><stop offset="1" stop-color="#a8d0fa"/></linearGradient>
- <linearGradient id="green" x2="1" y2="1"><stop stop-color="#e1f8e9"/><stop offset="1" stop-color="#b8ebc9"/></linearGradient>
- <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#000" flood-opacity=".22"/></filter>
- <marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11Z" fill="#173b62"/></marker>
- <style>
- .h{font:700 34px Arial;fill:#fff}.sub{font:20px Arial;fill:#c8d9ec}.t{font:700 21px Arial;fill:#102b49}.s{font:17px Arial;fill:#183653}.small{font:15px Arial;fill:#29435d}.white{fill:#fff;font:700 20px Arial}.line{stroke:#173b62;stroke-width:4;fill:none;marker-end:url(#arr)}.dash{stroke-dasharray:10 8}
- </style>
-</defs>
-<rect width="1600" height="1050" fill="#f3f7fc"/>
-<rect width="1600" height="170" fill="url(#bg)"/>
-<text x="70" y="72" class="h">ARQUITETURA — VENDA DE INGRESSOS EM ALTA CONCORRÊNCIA</text>
-<text x="72" y="116" class="sub">Rock in Rio • Escalabilidade horizontal • Fila justa • Consistência de estoque</text>
-<rect x="1290" y="42" width="240" height="78" rx="18" fill="#173c64" stroke="#54a9ff" stroke-width="2"/>
-<text x="1410" y="73" text-anchor="middle" class="white">MILHÕES DE</text><text x="1410" y="100" text-anchor="middle" class="white">ACESSOS</text>
-
-<!-- Top flow -->
-<g filter="url(#shadow)">
- <rect x="45" y="225" width="205" height="150" rx="18" fill="url(#blue)" stroke="#397dbd" stroke-width="2"/>
- <rect x="300" y="225" width="205" height="150" rx="18" fill="url(#blue)" stroke="#397dbd" stroke-width="2"/>
- <rect x="555" y="225" width="205" height="150" rx="18" fill="url(#blue)" stroke="#397dbd" stroke-width="2"/>
- <rect x="810" y="225" width="230" height="150" rx="18" fill="url(#green)" stroke="#39a45e" stroke-width="2"/>
- <rect x="1090" y="225" width="220" height="150" rx="18" fill="url(#green)" stroke="#39a45e" stroke-width="2"/>
- <rect x="1360" y="225" width="195" height="150" rx="18" fill="#eee8ff" stroke="#8263c7" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs><linearGradient id="head" x2="1" y2="1"><stop stop-color="#08172b"/><stop offset="1" stop-color="#183d62"/></linearGradient><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#173b62"/></marker><style>.title{font:700 34px Arial;fill:white}.sub{font:20px Arial;fill:#d4e5f5}.h{font:700 21px Arial;fill:#102b49}.p{font:17px Arial;fill:#193c5b}.sm{font:15px Arial;fill:#294760}.arr{stroke:#173b62;stroke-width:4;fill:none;marker-end:url(#a)}</style></defs>
+<rect width="1600" height="1000" fill="#f2f6fb"/><rect width="1600" height="150" fill="url(#head)"/>
+<text x="55" y="65" class="title">ARQUITETURA DE VENDA DE INGRESSOS — ROCK IN RIO</text><text x="58" y="108" class="sub">Alta concorrência • Fila justa • Estoque consistente • Escalabilidade horizontal</text>
+<g stroke-width="2">
+<rect x="45" y="205" width="205" height="145" rx="16" fill="#d9edff" stroke="#397dbd"/><rect x="295" y="205" width="205" height="145" rx="16" fill="#d9edff" stroke="#397dbd"/><rect x="545" y="205" width="205" height="145" rx="16" fill="#d9edff" stroke="#397dbd"/><rect x="795" y="205" width="220" height="145" rx="16" fill="#dcf5e5" stroke="#39a45e"/><rect x="1060" y="205" width="240" height="145" rx="16" fill="#fff0d7" stroke="#d99a32"/><rect x="1345" y="205" width="210" height="145" rx="16" fill="#eee8ff" stroke="#8263c7"/>
 </g>
-<g text-anchor="middle">
- <text x="147" y="267" class="t">USUÁRIOS</text><text x="147" y="300" class="s">Web / Mobile</text><text x="147" y="330" class="small">Internet rápida ou lenta</text><text x="147" y="353" class="small">Todos recebem protocolo</text>
- <text x="402" y="267" class="t">CDN + WAF</text><text x="402" y="300" class="s">Cache de conteúdo</text><text x="402" y="330" class="small">Anti-DDoS / rate limit</text><text x="402" y="353" class="small">Protege a origem</text>
- <text x="657" y="267" class="t">LOAD BALANCER</text><text x="657" y="300" class="s">Distribui requisições</text><text x="657" y="330" class="small">Health checks</text><text x="657" y="353" class="small">Autoscaling horizontal</text>
- <text x="925" y="267" class="t">API GATEWAY</text><text x="925" y="300" class="s">Autenticação / sessão</text><text x="925" y="330" class="small">Idempotency-Key</text><text x="925" y="353" class="small">Limites por cliente</text>
- <text x="1200" y="267" class="t">FILA VIRTUAL</text><text x="1200" y="300" class="s">Sequência atribuída</text><text x="1200" y="330" class="small">Timestamp do servidor</text><text x="1200" y="353" class="small">Token + posição assinados</text>
- <text x="1457" y="267" class="t">PAINEL</text><text x="1457" y="300" class="s">Status da fila</text><text x="1457" y="330" class="small">Atualização por polling</text><text x="1457" y="353" class="small">ou SSE</text>
-</g>
-<path d="M250 300H294 M505 300H549 M760 300H804 M1040 300H1084 M1310 300H1354" class="line"/>
-
-<!-- queue and processing -->
-<rect x="300" y="440" width="1000" height="112" rx="18" fill="#fff0d7" stroke="#e39a27" stroke-width="2" filter="url(#shadow)"/>
-<text x="800" y="478" text-anchor="middle" class="t">DISPATCHER DA FILA — LIBERAÇÃO CONTROLADA</text>
-<text x="800" y="510" text-anchor="middle" class="s">Consome posições em ordem FIFO; libera lotes conforme a capacidade real do checkout</text>
-<text x="800" y="535" text-anchor="middle" class="small">A posição é definida no servidor, não pelo tempo de resposta do navegador ou pela velocidade da conexão</text>
-<path d="M1200 375V410H1100V434 M925 375V410H500V434" class="line"/>
-<path d="M800 552V602" class="line"/>
-
-<g filter="url(#shadow)">
- <rect x="70" y="620" width="330" height="170" rx="18" fill="url(#green)" stroke="#39a45e" stroke-width="2"/>
- <rect x="470" y="620" width="330" height="170" rx="18" fill="#e7efff" stroke="#5483c7" stroke-width="2"/>
- <rect x="870" y="620" width="300" height="170" rx="18" fill="#eee8ff" stroke="#8263c7" stroke-width="2"/>
- <rect x="1240" y="620" width="290" height="170" rx="18" fill="#ffe9e4" stroke="#d87960" stroke-width="2"/>
-</g>
-<g text-anchor="middle">
- <text x="235" y="660" class="t">SERVIÇO DE RESERVA</text><text x="235" y="695" class="s">Valida token e elegibilidade</text><text x="235" y="725" class="s">Reserva atômica do lote</text><text x="235" y="755" class="small">TTL / expiração da reserva</text>
- <text x="635" y="660" class="t">ESTOQUE TRANSACIONAL</text><text x="635" y="695" class="s">Banco relacional ACID</text><text x="635" y="725" class="s">UPDATE condicional + lock</text><text x="635" y="755" class="small">Nunca permite saldo negativo</text>
- <text x="1020" y="660" class="t">PAGAMENTO</text><text x="1020" y="695" class="s">PIX / Cartão</text><text x="1020" y="725" class="s">Webhook autenticado</text><text x="1020" y="755" class="small">Idempotência na confirmação</text>
- <text x="1385" y="660" class="t">EMISSÃO DO INGRESSO</text><text x="1385" y="695" class="s">Somente após aprovação</text><text x="1385" y="725" class="s">QR Code único / antifraude</text><text x="1385" y="755" class="small">E-mail + carteira do cliente</text>
-</g>
-<path d="M800 602H235V614 M400 705H464 M800 705H864 M1170 705H1234" class="line"/>
-
-<!-- persistence / async -->
-<rect x="250" y="850" width="420" height="115" rx="16" fill="#e7efff" stroke="#5483c7" stroke-width="2"/>
-<text x="460" y="888" text-anchor="middle" class="t">EVENT BUS / WORKERS</text>
-<text x="460" y="920" text-anchor="middle" class="s">E-mail, emissão, conciliação e auditoria</text>
-<text x="460" y="945" text-anchor="middle" class="small">Retentativas + dead-letter queue</text>
-<rect x="750" y="850" width="360" height="115" rx="16" fill="#f0f2f5" stroke="#77879a" stroke-width="2"/>
-<text x="930" y="888" text-anchor="middle" class="t">CACHE REDIS</text>
-<text x="930" y="920" text-anchor="middle" class="s">Sessões, posição e leitura rápida</text>
-<text x="930" y="945" text-anchor="middle" class="small">Não é fonte definitiva do estoque</text>
-<rect x="1190" y="850" width="340" height="115" rx="16" fill="#e1f8e9" stroke="#39a45e" stroke-width="2"/>
-<text x="1360" y="888" text-anchor="middle" class="t">OBSERVABILIDADE</text>
-<text x="1360" y="920" text-anchor="middle" class="s">Métricas, logs, tracing e alertas</text>
-<text x="1360" y="945" text-anchor="middle" class="small">Fila, latência, erros e estoque</text>
-<path d="M1385 790V825H460V844 M635 790V825H930V844 M1020 790V825H1360V844" class="line"/>
-
-<rect x="45" y="990" width="1510" height="42" rx="12" fill="#102b49"/>
-<text x="800" y="1018" text-anchor="middle" style="font:700 18px Arial;fill:#fff">GARANTIAS: fila justa • estoque sem overselling • pagamento idempotente • expiração automática • escala horizontal</text>
+<g text-anchor="middle"><text x="147" y="244" class="h">USUÁRIOS</text><text x="147" y="278" class="p">Web / Mobile</text><text x="147" y="308" class="sm">Conexões rápidas</text><text x="147" y="330" class="sm">ou lentas</text>
+<text x="397" y="244" class="h">CDN + WAF</text><text x="397" y="278" class="p">Cache estático</text><text x="397" y="308" class="sm">Anti-DDoS / rate limit</text><text x="397" y="330" class="sm">Protege a origem</text>
+<text x="647" y="244" class="h">LOAD BALANCER</text><text x="647" y="278" class="p">Distribui requisições</text><text x="647" y="308" class="sm">Health checks</text><text x="647" y="330" class="sm">Autoscaling</text>
+<text x="905" y="244" class="h">API GATEWAY</text><text x="905" y="278" class="p">Autenticação</text><text x="905" y="308" class="sm">Sessão + Idempotency-Key</text><text x="905" y="330" class="sm">Rate limit por usuário</text>
+<text x="1180" y="244" class="h">LOBBY / FILA</text><text x="1180" y="278" class="p">Janela pré-venda</text><text x="1180" y="308" class="sm">Sorteio auditável na abertura</text><text x="1180" y="330" class="sm">Token assinado + posição</text>
+<text x="1450" y="244" class="h">CLIENTE</text><text x="1450" y="278" class="p">Posição / previsão</text><text x="1450" y="308" class="sm">Polling ou SSE</text><text x="1450" y="330" class="sm">Página leve</text></g>
+<path d="M250 277H289 M500 277H539 M750 277H789 M1015 277H1054 M1300 277H1339" class="arr"/>
+<rect x="270" y="405" width="1060" height="112" rx="18" fill="#fff0d7" stroke="#d99a32" stroke-width="2"/>
+<text x="800" y="444" text-anchor="middle" class="h">DISPATCHER — LIBERAÇÃO GRADUAL E CONTROLADA</text><text x="800" y="478" text-anchor="middle" class="p">Após sorteio dos participantes presentes na janela, a fila segue FIFO pela ordem atribuída</text><text x="800" y="502" text-anchor="middle" class="sm">A velocidade da internet não define a posição; o servidor emite e valida os tokens</text>
+<path d="M1180 350V390H1110V399 M905 350V390H500V399 M800 517V575" class="arr"/>
+<g stroke-width="2"><rect x="45" y="590" width="340" height="165" rx="16" fill="#dcf5e5" stroke="#39a45e"/><rect x="435" y="590" width="340" height="165" rx="16" fill="#e3edff" stroke="#5483c7"/><rect x="825" y="590" width="300" height="165" rx="16" fill="#eee8ff" stroke="#8263c7"/><rect x="1175" y="590" width="380" height="165" rx="16" fill="#ffe9e4" stroke="#d87960"/></g>
+<g text-anchor="middle"><text x="215" y="630" class="h">RESERVA</text><text x="215" y="666" class="p">Valida token / limite por CPF</text><text x="215" y="697" class="p">Reserva temporária (TTL)</text><text x="215" y="729" class="sm">Expira se não houver pagamento</text>
+<text x="605" y="630" class="h">ESTOQUE TRANSACIONAL</text><text x="605" y="666" class="p">Banco relacional ACID</text><text x="605" y="697" class="p">UPDATE condicional / lock</text><text x="605" y="729" class="sm">Saldo nunca fica negativo</text>
+<text x="975" y="630" class="h">PAGAMENTO</text><text x="975" y="666" class="p">PIX / Cartão</text><text x="975" y="697" class="p">Webhook autenticado</text><text x="975" y="729" class="sm">Confirmação idempotente</text>
+<text x="1365" y="630" class="h">EMISSÃO</text><text x="1365" y="666" class="p">Só após pagamento aprovado</text><text x="1365" y="697" class="p">QR Code único / antifraude</text><text x="1365" y="729" class="sm">E-mail + carteira do cliente</text></g>
+<path d="M800 575H215V584 M385 672H429 M775 672H819 M1125 672H1169" class="arr"/>
+<rect x="110" y="825" width="400" height="115" rx="16" fill="#e3edff" stroke="#5483c7" stroke-width="2"/><text x="310" y="862" text-anchor="middle" class="h">EVENT BUS + WORKERS</text><text x="310" y="895" text-anchor="middle" class="p">E-mail, emissão, conciliação e auditoria</text><text x="310" y="920" text-anchor="middle" class="sm">Retentativas + dead-letter queue</text>
+<rect x="600" y="825" width="400" height="115" rx="16" fill="#f0f2f5" stroke="#77879a" stroke-width="2"/><text x="800" y="862" text-anchor="middle" class="h">REDIS / CACHE</text><text x="800" y="895" text-anchor="middle" class="p">Sessões e posição da fila</text><text x="800" y="920" text-anchor="middle" class="sm">Não é fonte definitiva do estoque</text>
+<rect x="1090" y="825" width="400" height="115" rx="16" fill="#dcf5e5" stroke="#39a45e" stroke-width="2"/><text x="1290" y="862" text-anchor="middle" class="h">OBSERVABILIDADE</text><text x="1290" y="895" text-anchor="middle" class="p">Métricas, logs, tracing e alertas</text><text x="1290" y="920" text-anchor="middle" class="sm">Fila, latência, erros e estoque</text>
+<path d="M215 755V800H310V819 M605 755V800H800V819 M975 755V800H1290V819" class="arr"/>
+<rect x="45" y="958" width="1510" height="30" rx="10" fill="#102b49"/><text x="800" y="980" text-anchor="middle" style="font:700 17px Arial;fill:white">GARANTIAS: fila justa • sem overselling • pagamento idempotente • reservas com expiração • escala horizontal</text>
 </svg>
